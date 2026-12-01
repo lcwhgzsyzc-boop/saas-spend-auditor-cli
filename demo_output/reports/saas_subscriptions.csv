@@ -1,0 +1,18 @@
+﻿vendor,plan,category,cycle,currency,occurrences,first_seen,last_seen,latest_amount,annual_cost,price_change_pct,status,source_files
+Adobe,Creative Cloud,Design,Monthly,USD,14,2025-01-15,2026-02-15,59.99,719.88,9.1,active,credit_card_statement.csv
+Vercel,Pro,Cloud infrastructure,Monthly,USD,14,2025-01-15,2026-02-15,25.00,300.00,25.0,active,credit_card_statement.csv
+DigitalOcean,DigitalOcean,Cloud infrastructure,Monthly,USD,14,2025-01-15,2026-02-15,24.00,288.00,0.0,active,credit_card_statement.csv
+HubSpot,Starter,CRM & sales,Monthly,USD,14,2025-01-15,2026-02-15,23.00,276.00,15.0,active,credit_card_statement.csv
+Anthropic,Claude Pro,AI tools,Monthly,USD,11,2025-04-15,2026-02-15,20.00,240.00,0.0,active,credit_card_statement.csv
+OpenAI,Chatgpt Plus,AI tools,Monthly,USD,14,2025-01-15,2026-02-15,20.00,240.00,0.0,active,credit_card_statement.csv
+Adobe,Acrobat Pro,Design,Monthly,USD,14,2025-01-15,2026-02-15,19.99,239.88,0.0,active,credit_card_statement.csv
+Zoom,Pro,Communication,Monthly,USD,14,2025-01-15,2026-02-15,15.99,191.88,0.0,active,credit_card_statement.csv
+Figma,Professional,Design,Monthly,USD,15,2025-01-15,2026-02-15,15.00,180.00,0.0,active,credit_card_statement.csv
+Slack,Pro Business,Communication,Monthly,USD,14,2025-01-15,2026-02-15,12.50,150.00,0.0,active,credit_card_statement.csv
+Notion,Plus,Productivity,Monthly,USD,14,2025-01-15,2026-02-15,12.00,144.00,20.0,active,credit_card_statement.csv
+GitHub,Copilot,Developer tools,Monthly,USD,9,2025-06-15,2026-02-15,10.00,120.00,0.0,active,credit_card_statement.csv
+Slack,Pro,Communication,Monthly,USD,14,2025-01-15,2026-02-15,8.75,105.00,0.0,active,credit_card_statement.csv
+Google Workspace,Business Starter,Productivity,Monthly,USD,14,2025-01-15,2026-02-15,7.20,86.40,0.0,active,credit_card_statement.csv
+Microsoft 365,Business Basic,Productivity,Monthly,USD,14,2025-01-15,2026-02-15,6.00,72.00,0.0,active,credit_card_statement.csv
+1Password,Business,Security,Annual,USD,2,2025-02-01,2026-02-01,71.88,71.88,20.0,active,credit_card_statement.csv
+GitHub,Team,Developer tools,Monthly,USD,14,2025-01-15,2026-02-15,4.00,48.00,0.0,active,credit_card_statement.csv
