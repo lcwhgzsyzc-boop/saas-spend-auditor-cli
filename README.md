@@ -6,7 +6,7 @@
 [![Zero dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)](#requirements)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Works offline](https://img.shields.io/badge/network-not%20required-lightgrey)](#privacy)
-[![Pro version](https://img.shields.io/badge/Pro-166%20vendors%20%2412-ff90e8)](https://github.com/lcwhgzsyzc-boop/saas-spend-auditor-cli#pro)
+[![Pro version](https://img.shields.io/badge/Pro-166%20vendors%20%2412-ff90e8)](https://3275766967876.gumroad.com/l/dqsrw)
 
 `saas_auditor.py` reads a bank or credit-card statement CSV, recognises common SaaS merchant descriptors, reconstructs recurring billing streams, and writes an annual-waste report as CSV + JSON.
 
@@ -250,7 +250,7 @@ Always inspect the evidence before cancelling. The free edition is a first pass;
 | Cancellation / downgrade / refund email pack | — | ✅ |
 | Commercial-use license | — | ✅ |
 
-### → [Get SaaS Spend Auditor Pro — $12](https://github.com/lcwhgzsyzc-boop/saas-spend-auditor-cli#pro)
+### → [Get SaaS Spend Auditor Pro — $12](https://3275766967876.gumroad.com/l/dqsrw)
 
 One purchase, no subscription. Includes the Pro CLI, the MIT core, `vendors.json`, the dashboard generator, the email generator, and a commercial-use license.
 
